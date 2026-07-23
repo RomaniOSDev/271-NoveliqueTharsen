@@ -1,0 +1,487 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0406B624ECB34D72AD48FEDC /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5C0F3ABE99A42FEBA8035EA /* AppDelegate.swift */; };
+		0463DCF15CF749EEB7AC31EE /* HapticManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E60E67CDB5634FBF953BCA8A /* HapticManager.swift */; };
+		357848974C37485E89164B4D /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F757D9F3A4CA4904B9B454EC /* MainTabView.swift */; };
+		39F2598443444DEAABD30B72 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74CBEDA3F4254FFEABD24883 /* ContentView.swift */; };
+		40A103E123A646E4A0C27F88 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07BEB60AD2254EA5AE5364E5 /* Models.swift */; };
+		50128A58464E470CB259D92C /* SnippetsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 772E904E08574C4B8F0D4521 /* SnippetsView.swift */; };
+		62450AE014524F7D810B07FA /* AchievementsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2054872F82E64F0AAA266A32 /* AchievementsView.swift */; };
+		68FF0D49E05E407A92A502B0 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC9DD827C76C4BCB854B6A73 /* SceneDelegate.swift */; };
+		6F761288B1F44B82A139672C /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B454222CAAEE4FD6A023B6C9 /* SettingsView.swift */; };
+		8809F49827A8456C947AAF96 /* SafeBackground.swift in Sources */ = {isa = PBXBuildFile; fileRef = 669DD3E64A8248FEA3B0B867 /* SafeBackground.swift */; };
+		9DA6799B3D654583B0C48166 /* AppLinks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 215FFB17EF7943119363BD3B /* AppLinks.swift */; };
+		A10000000000000000000014 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000011 /* Assets.xcassets */; };
+		A10000000000000000000015 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000013 /* LaunchScreen.storyboard */; };
+		B1A10001FOCUS00000000001 /* FocusTimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1A10001FOCUS00000000002 /* FocusTimerView.swift */; };
+		B1A10001ILLUS00000000001 /* StoryIllustration.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1A10001ILLUS00000000002 /* StoryIllustration.swift */; };
+		B1A10001SHARE00000000001 /* ShareSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1A10001SHARE00000000002 /* ShareSheet.swift */; };
+		B1A10001SOUND00000000001 /* SoundManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1A10001SOUND00000000002 /* SoundManager.swift */; };
+		B1A10001STATS00000000001 /* StatisticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1A10001STATS00000000002 /* StatisticsView.swift */; };
+		C5A34688D9824671983D4BF2 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4E0BBC12BC04F7985BD371D /* OnboardingView.swift */; };
+		FCA7B293EE2D401EB0D9B0A3 /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED0053FA17984328B98A4AB8 /* AppStore.swift */; };
+		FD10BB90C6254F059993286B /* CaptionsDiscoverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDB8CBE9DE354467A47A9AFB /* CaptionsDiscoverView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		07BEB60AD2254EA5AE5364E5 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		2054872F82E64F0AAA266A32 /* AchievementsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementsView.swift; sourceTree = "<group>"; };
+		215FFB17EF7943119363BD3B /* AppLinks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLinks.swift; sourceTree = "<group>"; };
+		2443F773A151B89A23045BA0 /* Pods_NoveliqueTharsen.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_NoveliqueTharsen.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		669DD3E64A8248FEA3B0B867 /* SafeBackground.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafeBackground.swift; sourceTree = "<group>"; };
+		74CBEDA3F4254FFEABD24883 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		772E904E08574C4B8F0D4521 /* SnippetsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnippetsView.swift; sourceTree = "<group>"; };
+		839CC5463BC85F7FC22F4871 /* Pods-NoveliqueTharsen.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-NoveliqueTharsen.release.xcconfig"; path = "Target Support Files/Pods-NoveliqueTharsen/Pods-NoveliqueTharsen.release.xcconfig"; sourceTree = "<group>"; };
+		A10000000000000000000006 /* NoveliqueTharsen.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NoveliqueTharsen.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10000000000000000000011 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A10000000000000000000012 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A10000000000000000000013 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		AC9DD827C76C4BCB854B6A73 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		B1A10001FOCUS00000000002 /* FocusTimerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerView.swift; sourceTree = "<group>"; };
+		B1A10001ILLUS00000000002 /* StoryIllustration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoryIllustration.swift; sourceTree = "<group>"; };
+		B1A10001SHARE00000000002 /* ShareSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareSheet.swift; sourceTree = "<group>"; };
+		B1A10001SOUND00000000002 /* SoundManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundManager.swift; sourceTree = "<group>"; };
+		B1A10001STATS00000000002 /* StatisticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsView.swift; sourceTree = "<group>"; };
+		B454222CAAEE4FD6A023B6C9 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		B4E0BBC12BC04F7985BD371D /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		D5C0F3ABE99A42FEBA8035EA /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		DDB8CBE9DE354467A47A9AFB /* CaptionsDiscoverView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptionsDiscoverView.swift; sourceTree = "<group>"; };
+		E4E7C153A87938B64D89FD37 /* Pods-NoveliqueTharsen.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-NoveliqueTharsen.debug.xcconfig"; path = "Target Support Files/Pods-NoveliqueTharsen/Pods-NoveliqueTharsen.debug.xcconfig"; sourceTree = "<group>"; };
+		E60E67CDB5634FBF953BCA8A /* HapticManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticManager.swift; sourceTree = "<group>"; };
+		ED0053FA17984328B98A4AB8 /* AppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStore.swift; sourceTree = "<group>"; };
+		F757D9F3A4CA4904B9B454EC /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A10000000000000000000005 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2FF2798B69F947258BA6CE1E /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				07BEB60AD2254EA5AE5364E5 /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		3BA9921B69BDC2BBC872DE38 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				E4E7C153A87938B64D89FD37 /* Pods-NoveliqueTharsen.debug.xcconfig */,
+				839CC5463BC85F7FC22F4871 /* Pods-NoveliqueTharsen.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		4C9147399BA343BA951BDF22 /* Captions */ = {
+			isa = PBXGroup;
+			children = (
+				DDB8CBE9DE354467A47A9AFB /* CaptionsDiscoverView.swift */,
+			);
+			path = Captions;
+			sourceTree = "<group>";
+		};
+		53659F1D176C4CD6BDCE066C /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				ED0053FA17984328B98A4AB8 /* AppStore.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		5EAB77A56D9140879C53DAE6 /* Snippets */ = {
+			isa = PBXGroup;
+			children = (
+				772E904E08574C4B8F0D4521 /* SnippetsView.swift */,
+			);
+			path = Snippets;
+			sourceTree = "<group>";
+		};
+		5EF6A76EA7214077A57ABE21 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				B4E0BBC12BC04F7985BD371D /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		647FDC3D13C741A221CEB945 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				2443F773A151B89A23045BA0 /* Pods_NoveliqueTharsen.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		6A45BFA389334560AA0FB18A /* Application */ = {
+			isa = PBXGroup;
+			children = (
+				D5C0F3ABE99A42FEBA8035EA /* AppDelegate.swift */,
+				AC9DD827C76C4BCB854B6A73 /* SceneDelegate.swift */,
+			);
+			path = Application;
+			sourceTree = "<group>";
+		};
+		85C860E24BD547A1B9DD6981 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				B454222CAAEE4FD6A023B6C9 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		88DF2512CC4D4A1D84F41160 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		906FE3C352E744F5ABD925A5 /* Achievements */ = {
+			isa = PBXGroup;
+			children = (
+				2054872F82E64F0AAA266A32 /* AchievementsView.swift */,
+			);
+			path = Achievements;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000007 = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000009 /* NoveliqueTharsen */,
+				A10000000000000000000008,
+				3BA9921B69BDC2BBC872DE38 /* Pods */,
+				647FDC3D13C741A221CEB945 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		A10000000000000000000008 = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000006 /* NoveliqueTharsen.app */,
+			);
+			sourceTree = "<group>";
+		};
+		A10000000000000000000009 /* NoveliqueTharsen */ = {
+			isa = PBXGroup;
+			children = (
+				6A45BFA389334560AA0FB18A /* Application */,
+				2FF2798B69F947258BA6CE1E /* Models */,
+				53659F1D176C4CD6BDCE066C /* Services */,
+				E98DE3328B0F471F8143644C /* Utilities */,
+				E54C40FE9D9E4743B3E17453 /* Views */,
+				88DF2512CC4D4A1D84F41160 /* Resources */,
+				A10000000000000000000011 /* Assets.xcassets */,
+				A10000000000000000000012 /* Info.plist */,
+				A10000000000000000000013 /* LaunchScreen.storyboard */,
+			);
+			path = NoveliqueTharsen;
+			sourceTree = "<group>";
+		};
+		B1A10001FOCUS00000000003 /* Focus */ = {
+			isa = PBXGroup;
+			children = (
+				B1A10001FOCUS00000000002 /* FocusTimerView.swift */,
+			);
+			path = Focus;
+			sourceTree = "<group>";
+		};
+		B1A10001ILLUS00000000003 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				B1A10001ILLUS00000000002 /* StoryIllustration.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		B1A10001STATS00000000003 /* Statistics */ = {
+			isa = PBXGroup;
+			children = (
+				B1A10001STATS00000000002 /* StatisticsView.swift */,
+			);
+			path = Statistics;
+			sourceTree = "<group>";
+		};
+		E54C40FE9D9E4743B3E17453 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				74CBEDA3F4254FFEABD24883 /* ContentView.swift */,
+				F757D9F3A4CA4904B9B454EC /* MainTabView.swift */,
+				5EF6A76EA7214077A57ABE21 /* Onboarding */,
+				5EAB77A56D9140879C53DAE6 /* Snippets */,
+				4C9147399BA343BA951BDF22 /* Captions */,
+				B1A10001FOCUS00000000003 /* Focus */,
+				B1A10001STATS00000000003 /* Statistics */,
+				906FE3C352E744F5ABD925A5 /* Achievements */,
+				85C860E24BD547A1B9DD6981 /* Settings */,
+				B1A10001ILLUS00000000003 /* Components */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		E98DE3328B0F471F8143644C /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				215FFB17EF7943119363BD3B /* AppLinks.swift */,
+				669DD3E64A8248FEA3B0B867 /* SafeBackground.swift */,
+				E60E67CDB5634FBF953BCA8A /* HapticManager.swift */,
+				B1A10001SOUND00000000002 /* SoundManager.swift */,
+				B1A10001SHARE00000000002 /* ShareSheet.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A10000000000000000000002 /* NoveliqueTharsen */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1000000000000000000000C /* Build configuration list for PBXNativeTarget "NoveliqueTharsen" */;
+			buildPhases = (
+				629D3969F8C02E8BD17AE9A1 /* [CP] Check Pods Manifest.lock */,
+				A10000000000000000000003 /* Sources */,
+				A10000000000000000000005 /* Frameworks */,
+				A10000000000000000000004 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NoveliqueTharsen;
+			productName = NoveliqueTharsen;
+			productReference = A10000000000000000000006 /* NoveliqueTharsen.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A10000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					A10000000000000000000002 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = A1000000000000000000000B /* Build configuration list for PBXProject "NoveliqueTharsen" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A10000000000000000000007;
+			productRefGroup = A10000000000000000000008;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A10000000000000000000002 /* NoveliqueTharsen */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A10000000000000000000004 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000014 /* Assets.xcassets in Resources */,
+				A10000000000000000000015 /* LaunchScreen.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		629D3969F8C02E8BD17AE9A1 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-NoveliqueTharsen-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A10000000000000000000003 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0406B624ECB34D72AD48FEDC /* AppDelegate.swift in Sources */,
+				68FF0D49E05E407A92A502B0 /* SceneDelegate.swift in Sources */,
+				40A103E123A646E4A0C27F88 /* Models.swift in Sources */,
+				FCA7B293EE2D401EB0D9B0A3 /* AppStore.swift in Sources */,
+				9DA6799B3D654583B0C48166 /* AppLinks.swift in Sources */,
+				8809F49827A8456C947AAF96 /* SafeBackground.swift in Sources */,
+				0463DCF15CF749EEB7AC31EE /* HapticManager.swift in Sources */,
+				B1A10001SOUND00000000001 /* SoundManager.swift in Sources */,
+				B1A10001SHARE00000000001 /* ShareSheet.swift in Sources */,
+				B1A10001ILLUS00000000001 /* StoryIllustration.swift in Sources */,
+				39F2598443444DEAABD30B72 /* ContentView.swift in Sources */,
+				357848974C37485E89164B4D /* MainTabView.swift in Sources */,
+				C5A34688D9824671983D4BF2 /* OnboardingView.swift in Sources */,
+				50128A58464E470CB259D92C /* SnippetsView.swift in Sources */,
+				FD10BB90C6254F059993286B /* CaptionsDiscoverView.swift in Sources */,
+				B1A10001FOCUS00000000001 /* FocusTimerView.swift in Sources */,
+				B1A10001STATS00000000001 /* StatisticsView.swift in Sources */,
+				62450AE014524F7D810B07FA /* AchievementsView.swift in Sources */,
+				6F761288B1F44B82A139672C /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A1000000000000000000000D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A1000000000000000000000E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A1000000000000000000000F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E4E7C153A87938B64D89FD37 /* Pods-NoveliqueTharsen.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = NoveliqueTharsen/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Novelique Tharsen";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.syr.n0v3l1q83th3rs0n;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A10000000000000000000010 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 839CC5463BC85F7FC22F4871 /* Pods-NoveliqueTharsen.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = NoveliqueTharsen/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Novelique Tharsen";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.syr.n0v3l1q83th3rs0n;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A1000000000000000000000B /* Build configuration list for PBXProject "NoveliqueTharsen" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1000000000000000000000D /* Debug */,
+				A1000000000000000000000E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1000000000000000000000C /* Build configuration list for PBXNativeTarget "NoveliqueTharsen" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1000000000000000000000F /* Debug */,
+				A10000000000000000000010 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A10000000000000000000001 /* Project object */;
+}
