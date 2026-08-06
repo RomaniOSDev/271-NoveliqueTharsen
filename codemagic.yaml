@@ -8,7 +8,8 @@ workflows:
           XCODE_WORKSPACE: "NoveliqueTharsen.xcworkspace"
           XCODE_SCHEME: "NoveliqueTharsen"
           BUNDLE_ID: "com.syr.n0v3l1q83th3rs0n"
-          APP_STORE_APP_ID: 6756367614
+          EXTENSION_BUNDLE_ID: "com.syr.n0v3l1q83th3rs0n.NotificationServiceExtension"
+          APP_STORE_APP_ID: 6792758054
         xcode: latest
         cocoapods: 1.14.2
       scripts:
@@ -24,6 +25,7 @@ workflows:
         - name: Fetch signing files
           script: |
             app-store-connect fetch-signing-files $BUNDLE_ID --type IOS_APP_STORE --create
+            app-store-connect fetch-signing-files $EXTENSION_BUNDLE_ID --type IOS_APP_STORE --create
         - name: Use system default keychain
           script: |
             keychain add-certificates
